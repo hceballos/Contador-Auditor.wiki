@@ -38,16 +38,24 @@ Vamos a leer el libro mayor contable en formato .csv y luego haremos una base de
 Para realizar consultas de información (mostrar, insertar, actualizar y borrar datos).
 
 <h3>¿CUÁNTO se quiere hacer?</h3>
-<b>1) Reemplazar los procesos altamente manuales que muchas personas usan para manipular datos en Excel y/o Access.</b><br>
-<b>2) Potenciar el rendimiento en el análisis de información.<b><br>
+1) Reemplazar los procesos altamente manuales que muchas personas usan para manipular datos en Excel y/o Access.<br>
+2) Potenciar el rendimiento en el análisis de información.<br>
 
 <h3>¿CÓMO se va hacer?</h3>
-Importación de módulo sqlite3.
+1) Importación de módulo sqlite3.<br>
+2) Lectura de libro mayor en formato .csv (Aproximadamente 14.000 registros en menos de 2 segundos).<br>
+3) Crear una base de datos.<br>
+4) Crear una tabla en la base de datos.<br>
+5) Limpiar de información innecesaria (Líneas en blanco), usando expresiones regulares.<br>
+6) Dar nuevo formato a columna Fecha (Año-Mes-Día), usando expresiones regulares.<br>
+7) Normalizar información, transformando caracteres especiales, usando expresiones regulares.<br>
+8) Insertar los registros leídos de Libro mayor a la base de datos.<br>
+9) Confirmar la creación de una base de datos ("fichero".db), con toda la información del libro mayor.<br>
 
 
 <h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
-
+<br><br>
 Código Completo:
 El código tambien está disponible en mi Github (https://github.com/hceballos/Contador-Auditor)
 Siéntete libre de descargar y utilizar mi contenido.
