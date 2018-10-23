@@ -23,10 +23,11 @@ Héctor Ceballos Avilés
 ------------------------------------------------------------------------------------------------------------------
 Sin vueltas, vamos al grano.
 
-¿QUÉ se quiere hacer?
+
+<h3>¿QUÉ se quiere hacer?</h3>
 Vamos a leer el libro mayor contable en formato .csv y luego haremos una base de datos con esa información.
 
-¿POR QUÉ se quiere hacer?
+<h3>¿POR QUÉ se quiere hacer?</h3>
 Es Compacto : Ahorramos tener varios archivos con información dispersa.
 
 Es Rápido : Python puede obtener y modificar datos con mucha mayor velocidad que otros formatos de archivo. Así es posible satisfacer con rapidez consultas particulares del momento, sin necesidad de búsquedas visuales o procesos que requieren mucho tiempo.
@@ -37,15 +38,15 @@ Es Actual : Se dispone en cualquier momento de información precisa y al día.
 
 Cómodo : Al tener la información en un mismo sitio, ahorraremos tiempo y trabajo.
 
-¿PARA QUÉ se quiere hacer?
+<h3>¿PARA QUÉ se quiere hacer?</h3>
 Para realizar consultas de información (mostrar, insertar, actualizar y borrar datos).
 
-¿CUÁNTO se quiere hacer?
+<h3>¿CUÁNTO se quiere hacer?</h3>
 METAS
 1) Reemplazar los procesos altamente manuales que muchas personas usan para manipular datos en Excel y/o Access.
 2) Potenciar el rendimiento en el análisis de información.
 
-¿CÓMO se va hacer?
+<h3>¿CÓMO se va hacer?</h3>
 1) Importación de módulo sqlite3.
 2) Lectura de libro mayor en formato .csv (Aproximadamente 14.000 registros en menos de 2 segundos).
 3) Crear una base de datos.
@@ -56,9 +57,26 @@ METAS
 8) Insertar los registros leídos de Libro mayor a la base de datos.
 9) Confirmar la creación de una base de datos ("fichero".db), con toda la información del libro mayor.
 
-¿A QUIÉNES va dirigido?
+<h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
 
 Código Completo:
 El código tambien está disponible en mi Github (https://github.com/hceballos/Contador-Auditor)
 Siéntete libre de descargar y utilizar mi contenido.
+
+
+
+#!/usr/bin/python
+# -*- coding: utf-8 -*-
+import codecs
+# 1) Importacion de módulo sqlite3.
+import sqlite3
+import re
+
+class InputCCostos():
+    #4) Crear una tabla en la base de datos.
+    TABLE_NAME = 'MovimientosTabla'
+
+    TABLE_COLUMN_CUENTA = "CUENTA"
+    TABLE_COLUMN_FECHA = "FECHA"
+    TABLE_COLUMN_N_COMPROBANTE = "N_COMPROBANTE"
