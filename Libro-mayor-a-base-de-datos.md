@@ -198,4 +198,4 @@ if __name__ == '__main__':
     InputCCostos = InputCCostos(FILE_DB)
 ```
 
-[![Audi R8](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](https://www.youtube.com/watch?v=KOxbO0EI4MA "Audi R8")
+[![rrr](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](http://www.youtube.com/watch?v=KOxbO0EI4MA "wewe")
