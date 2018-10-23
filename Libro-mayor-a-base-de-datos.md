@@ -9,16 +9,17 @@ Si eres un contador que nunca ha oído hablar de Python o si has oído hablar de
 
 Envíame cualquier idea que tengas a ceballosaviles@gmail.com.
 
-Las publicaciones estarán en mi [Github] https://github.com/hceballos, en una de las siguientes categorías:
+Las publicaciones estarán en mi [GitHub](https://github.com/hceballos), en una de las siguientes categorías:
 
-• Contador Auditor.
-• Control de Gestión.
-• Análisis de Datos.
+• Contador Auditor.<br>
+• Control de Gestión.<br>
+• Análisis de Datos.<br>
+<br>
 Siéntete libre de descargar y utilizar mi contenido.
 
 Saludos, 
 
-<h3>Héctor Ceballos Avilés</h3>
+<h4>Héctor Ceballos Avilés</h4>
 
 -----------
 <br>
@@ -56,11 +57,10 @@ Para realizar consultas de información (mostrar, insertar, actualizar y borrar 
 
 <h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
-<br><br>
-Código Completo:
-El código tambien está disponible en mi Github (https://github.com/hceballos/Contador-Auditor)
+<br>
+<h3>Código Completo:</h3>
+El código tambien está disponible en mi Github (https://github.com/hceballos/Contador-Auditor)<br>
 Siéntete libre de descargar y utilizar mi contenido.
-
 
 ```python
 #!/usr/bin/python
