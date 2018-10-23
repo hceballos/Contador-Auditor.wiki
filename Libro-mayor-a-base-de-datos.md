@@ -18,9 +18,10 @@ Siéntete libre de descargar y utilizar mi contenido.
 
 Saludos, 
 
-*Héctor Ceballos Avilés*
+<h3>Héctor Ceballos Avilés</h3>
 
-<br><br><br>
+-----------
+<br>
 Sin vueltas, vamos al grano.
 
 
