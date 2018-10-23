@@ -52,7 +52,7 @@ Para realizar consultas de información (mostrar, insertar, actualizar y borrar 
 6) Dar nuevo formato a columna Fecha (Año-Mes-Día), usando expresiones regulares.<br>
 7) Normalizar información, transformando caracteres especiales, usando expresiones regulares.<br>
 8) Insertar los registros leídos de Libro mayor a la base de datos.<br>
-9) Confirmar la creación de una base de datos ("fichero".db), con toda la información del libro mayor.<br>
+9) Confirmar la creación de una base de datos ("data".db), con toda la información del libro mayor.<br>
 
 
 <h3>¿A QUIÉNES va dirigido?</h3>
