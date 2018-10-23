@@ -59,8 +59,10 @@ Para realizar consultas de información (mostrar, insertar, actualizar y borrar 
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
 <br>
 <h3>Código Completo:</h3>
-El código tambien está disponible en mi [GitHub](https://bit.ly/2AoBCl5) <br>
-Siéntete libre de descargar y utilizar mi contenido.
+
+
+El código también está disponible [Aquí](https://bit.ly/2AoBCl5). <br>
+Siéntete libre de descargar y utilizar mi contenido.<br>
 
 
 ```python
