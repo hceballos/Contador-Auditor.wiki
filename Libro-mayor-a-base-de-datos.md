@@ -59,7 +59,7 @@ Para realizar consultas de información (mostrar, insertar, actualizar y borrar 
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
 <br>
 <h3>Código Completo:</h3>
-El código tambien está disponible en mi Github (https://github.com/hceballos/Contador-Auditor)<br>
+El código también está disponible [aquí](https://github.com/hceballos/Contador-Auditor/blob/master/Libro_mayor_a_base_de_datos/Codigo_Libro_mayor_a_base_de_datos.py) <br>
 Siéntete libre de descargar y utilizar mi contenido.
 
 ```python
