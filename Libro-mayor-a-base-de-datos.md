@@ -202,4 +202,5 @@ if __name__ == '__main__':
     InputCCostos = InputCCostos(FILE_DB)
 ```
 
-<img src="https://raw.githubusercontent.com/hceballos/Notebooks/master/bloggif_5bced32417bbb.gif" width="700" height="500" />
+<a href="https://youtu.be/ued8Z5QuyT0" target="_blank"><img src="https://raw.githubusercontent.com/hceballos/Notebooks/master/2.png" 
+alt="IMAGE ALT TEXT HERE"  /></a>
