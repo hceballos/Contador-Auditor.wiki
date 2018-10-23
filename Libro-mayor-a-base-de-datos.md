@@ -61,7 +61,7 @@ Esta guía está dirigida a todos aquellos contadores y profesionales en general
 <h3>Código Completo:</h3>
 
 
-El código también está disponible [Aquí](https://bit.ly/2AoBCl5). <br>
+El código también está disponible [Aquí](https://bit.ly/2AoBCl5) . <br>
 Siéntete libre de descargar y utilizar mi contenido.<br>
 
 
