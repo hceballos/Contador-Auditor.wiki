@@ -61,3 +61,8 @@ import sqlite3
 import numpy as np
 import pandas as pd
 ```
+2) Conección con base de datos.
+
+```python
+cnx = sqlite3.connect('data.db')
+```
