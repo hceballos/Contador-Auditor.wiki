@@ -55,6 +55,7 @@ Esta guía está dirigida a todos aquellos contadores y profesionales en general
 
 
 <h3>1) Importación de librerias.</h3>
+
 ```python
 import sqlite3
 import numpy as np
