@@ -90,6 +90,7 @@ FROM
 ```
 
 <h3>4) Construir consulta por según saldos de la semana anterior.</h3>
+
 ```python
 SELECT 
     *
@@ -111,6 +112,7 @@ FROM
     )
 ```
 <h3>5) Construir consulta por según saldos del mes anterior.</h3>
+
 ```python
 SELECT 
     *
