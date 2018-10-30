@@ -176,7 +176,9 @@ El código también está disponible [Aquí](https://bit.ly/2qjDtSq) . <br>
 Siéntete libre de descargar y utilizar mi contenido.<br>
 
 <h3>Resultado en Excel</h3>
+
 ![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparaci%C3%B3n_de_cuentas_contables/shotExcel.png)
 
 <h3>Resultado en Html</h3>
+
 ![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparaci%C3%B3n_de_cuentas_contables/shotHtml.png)
