@@ -41,27 +41,27 @@ METAS<br>
 2) Potenciar el rendimiento en el análisis de información.
 
 <h3>¿CÓMO se va hacer?</h3>
-1) Importación de librerias.<br>
-2) Conección con base de datos<br>
+1) Importación de librerías.<br>
+2) Conexión con base de datos<br>
 3) Construir consulta por según saldos de la semana actual.<br>
 4) Construir consulta por según saldos de la semana anterior.<br>
 5) Construir consulta por según saldos del mes anterior.<br>
 6) Construir consulta por según saldos del año anterior.<br>
-7) Exportar informacion a formato Excel.<br>
-8) Exportar informacion a formato HTML.<br>
+7) Exportar información a formato Excel.<br>
+8) Exportar información a formato HTML.<br>
 
 <h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
 
 
-<h3>1) Importación de librerias.</h3>
+<h3>1) Importación de librerías.</h3>
 
 ```python
 import sqlite3
 import numpy as np
 import pandas as pd
 ```
-<h3>2) Conección con base de datos.</h3>
+<h3>2) Conexión con base de datos.</h3>
 
 ```python
 cnx = sqlite3.connect('data.db')
@@ -165,7 +165,7 @@ datos.to_excel(writer, sheet_name='Todas las cuentas')
 writer.save()
 ```
 
-<h3>8) Exportar informacion a formato HTML.</h3>
+<h3>8) Exportar información a formato HTML.</h3>
 
 ```python
 datos.to_html('Comparabilidad_de_estados_financieros.html')
