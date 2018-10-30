@@ -1,2 +1,2 @@
-from IPython.display import Image
-Image(filename='caratula.png')
+![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparación_de_cuentas_contables/caratula.png)
+
