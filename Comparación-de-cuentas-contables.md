@@ -23,3 +23,32 @@ Saludos,
 -----------
 <br>
 Sin vueltas, vamos al grano.
+
+<h3>QUÉ se quiere hacer?</h3>
+Comparar los saldos de todas las cuentas contables de la misma entidad en otras fechas, respecto de su saldo actual, saldo de hace 1 semana, 1 mes y 1 año.
+
+
+<h3>POR QUÉ se quiere hacer?</h3>
+Si la información financiera de una empresa no es comparable, no es útil.<br>
+La comparabilidad permite contrastar la información contable y ayuda a tomar mejores decisiones.
+
+<h3>¿PARA QUÉ se quiere hacer?</h3>
+Para permitir a los usuarios identificar y analizar las diferencias y similitudes con la información de la misma entidad a lo largo del tiempo.
+
+<h3>¿CUÁNTO se quiere hacer?</h3>
+METAS<br>
+1) Reemplazar los procesos manuales que muchas personas usan para manipular datos en Excel y/o Access.<br>
+2) Potenciar el rendimiento en el análisis de información.
+
+<h3>¿CÓMO se va hacer?</h3>
+1) Importación de librerias.<br>
+2) Conección con base de datos<br>
+3) Construir consulta por según saldos de la semana actual.<br>
+4) Construir consulta por según saldos de la semana anterior.<br>
+5) Construir consulta por según saldos del mes anterior.<br>
+6) Construir consulta por según saldos del año anterior.<br>
+7) Exportar informacion a formato Excel.<br>
+8) Exportar informacion a formato HTML.<br>
+
+<h3>¿A QUIÉNES va dirigido?</h3>
+Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
