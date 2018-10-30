@@ -61,8 +61,30 @@ import sqlite3
 import numpy as np
 import pandas as pd
 ```
-2) Conección con base de datos.
+<h3>2) Conección con base de datos.</h3>
 
 ```python
 cnx = sqlite3.connect('data.db')
+```
+<h3>3) Construir consulta por según saldos de la semana actual.</h3>
+
+```python
+SELECT 
+    *
+FROM
+    (SELECT 
+        cuenta, 
+        Sum(debe-haber) AS current_week 
+    FROM 
+        MovimientosTabla 
+    WHERE 
+        fecha between date('NOW', '-5 YEARS', 'START OF YEAR') and date('NOW') 
+    GROUP BY 
+        cuenta 
+    HAVING 
+        cuenta LIKE '%' 
+        AND [current_week]<>0 
+    ORDER BY 
+        cuenta asc 
+    )
 ```
