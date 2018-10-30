@@ -25,7 +25,7 @@ Saludos,
 Sin vueltas, vamos al grano.
 
 <h3>¿QUÉ se quiere hacer?</h3>
-Comparar los saldos de todas las cuentas contables de la misma entidad en otras fechas, respecto de su saldo actual, 1 semana, 1 mes y 1 año.
+Comparar los saldos de todas las cuentas contables de la misma entidad en otras fechas, respecto de su saldo actual, 1 semana, 1 mes y 1 año atrás.
 
 
 <h3>¿POR QUÉ se quiere hacer?</h3>
