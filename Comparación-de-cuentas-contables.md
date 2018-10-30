@@ -52,3 +52,11 @@ METAS<br>
 
 <h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
+
+
+<h3>1) Importación de librerias.</h3>
+```python
+import sqlite3
+import numpy as np
+import pandas as pd
+```
