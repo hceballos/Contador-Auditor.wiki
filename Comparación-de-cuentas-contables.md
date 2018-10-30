@@ -43,10 +43,10 @@ METAS<br>
 <h3>¿CÓMO se va hacer?</h3>
 1) Importación de librerías.<br>
 2) Conexión con base de datos<br>
-3) Construir consulta por según saldos de la semana actual.<br>
-4) Construir consulta por según saldos de la semana anterior.<br>
-5) Construir consulta por según saldos del mes anterior.<br>
-6) Construir consulta por según saldos del año anterior.<br>
+3) Construir consulta según saldos de la semana actual.<br>
+4) Construir consulta según saldos de la semana anterior.<br>
+5) Construir consulta según saldos del mes anterior.<br>
+6) Construir consulta según saldos del año anterior.<br>
 7) Exportar información a formato Excel.<br>
 8) Exportar información a formato HTML.<br>
 
@@ -66,7 +66,7 @@ import pandas as pd
 ```python
 cnx = sqlite3.connect('data.db')
 ```
-<h3>3) Construir consulta por según saldos de la semana actual.</h3>
+<h3>3) Construir consulta según saldos de la semana actual.</h3>
 
 ```python
 SELECT 
@@ -89,7 +89,7 @@ FROM
     )
 ```
 
-<h3>4) Construir consulta por según saldos de la semana anterior.</h3>
+<h3>4) Construir consulta según saldos de la semana anterior.</h3>
 
 ```python
 SELECT 
@@ -111,7 +111,7 @@ FROM
         cuenta asc 
     )
 ```
-<h3>5) Construir consulta por según saldos del mes anterior.</h3>
+<h3>5) Construir consulta según saldos del mes anterior.</h3>
 
 ```python
 SELECT 
@@ -134,7 +134,7 @@ FROM
         cuenta asc 
     )
 ```
-<h3>6) Construir consulta por según saldos del año anterior.</h3>
+<h3>6) Construir consulta según saldos del año anterior.</h3>
 
 ```python
 SELECT 
