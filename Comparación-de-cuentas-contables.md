@@ -175,3 +175,5 @@ datos.to_html('Comparabilidad_de_estados_financieros.html')
 
 El código también está disponible [Aquí](https://bit.ly/2qjDtSq) . <br>
 Siéntete libre de descargar y utilizar mi contenido.<br>
+
+![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparaci%C3%B3n_de_cuentas_contables/shotExcel.png)
