@@ -88,3 +88,47 @@ FROM
         cuenta asc 
     )
 ```
+
+<h3>4) Construir consulta por según saldos de la semana anterior.</h3>
+```python
+SELECT 
+    *
+FROM
+    (SELECT 
+        cuenta, 
+        Sum(debe-haber) AS last_week 
+    FROM 
+        MovimientosTabla 
+    WHERE 
+        fecha between date('NOW', '-5 YEARS', 'START OF YEAR') and date('NOW', '-7 DAYS') 
+    GROUP BY 
+        cuenta 
+    HAVING 
+        cuenta LIKE '%' 
+        AND [last_week]<>0 
+    ORDER BY 
+        cuenta asc 
+    )
+```
+<h3>5) Construir consulta por según saldos del mes anterior.</h3>
+```python
+SELECT 
+    *
+FROM
+    (SELECT 
+        cuenta, 
+        Sum(debe-haber) AS last_month 
+    FROM 
+        MovimientosTabla 
+    WHERE 
+        fecha between date('NOW', '-5 YEARS', 'START OF YEAR') and date('NOW', '-1 MONTHS') 
+    GROUP BY 
+        cuenta 
+    HAVING 
+        cuenta LIKE '%' 
+        AND 
+        [last_month]<>0 
+    ORDER BY 
+        cuenta asc 
+    )
+```
