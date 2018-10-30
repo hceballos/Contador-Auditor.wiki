@@ -24,11 +24,11 @@ Saludos,
 <br>
 Sin vueltas, vamos al grano.
 
-<h3>QUÉ se quiere hacer?</h3>
+<h3>¿QUÉ se quiere hacer?</h3>
 Comparar los saldos de todas las cuentas contables de la misma entidad en otras fechas, respecto de su saldo actual, saldo de hace 1 semana, 1 mes y 1 año.
 
 
-<h3>POR QUÉ se quiere hacer?</h3>
+<h3>¿POR QUÉ se quiere hacer?</h3>
 Si la información financiera de una empresa no es comparable, no es útil.<br>
 La comparabilidad permite contrastar la información contable y ayuda a tomar mejores decisiones.
 
