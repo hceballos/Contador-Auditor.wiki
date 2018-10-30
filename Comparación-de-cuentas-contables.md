@@ -134,3 +134,39 @@ FROM
         cuenta asc 
     )
 ```
+<h3>6) Construir consulta por según saldos del año anterior.</h3>
+
+```python
+SELECT 
+    *
+FROM
+    (SELECT 
+        cuenta, 
+        Sum(debe-haber) AS last_year 
+    FROM 
+        MovimientosTabla 
+    WHERE 
+        fecha between date('NOW', '-5 YEARS', 'START OF YEAR') and date('NOW', '-1 YEAR') 
+    GROUP BY 
+        cuenta 
+    HAVING 
+        cuenta LIKE '%' 
+        AND 
+        [last_year]<>0 
+    ORDER BY 
+        cuenta asc 
+    )
+```
+<h3>7) Exportar información a formato Excel.</h3>
+
+```python
+writer = pd.ExcelWriter('Comparabilidad_de_estados_financieros.xlsx', engine='xlsxwriter')
+datos.to_excel(writer, sheet_name='Todas las cuentas')
+writer.save()
+```
+
+<h3>8) Exportar informacion a formato HTML.</h3>
+
+```python
+datos.to_html('Comparabilidad_de_estados_financieros.html')
+```
